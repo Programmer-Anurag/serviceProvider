@@ -119,7 +119,7 @@ Live checks verified against the running app (`http://localhost:3000`) and Supab
 
 ## Deployment & Known Limitations
 
-- **Deployment status**: Not deployed yet from this local environment. Deploy directly to Vercel with the three environment variables listed above configured in project settings.
+- **Deployment status**: Live on Vercel at https://serviceprovider-zeta.vercel.app/
 - **Known limitations**:
   - Database/RLS integration checks are not yet wired into an automated CI script (`npm run test` runs the pure Vitest unit suite only).
   - Magic-link sign-in is not included in the login UI; email/password sign-in is implemented.
